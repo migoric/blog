@@ -33,6 +33,9 @@ export const LINKS = [
 	{ href: 'https://github.com/migoric/Meditor', label: 'Meditor' },
 	{ href: 'https://github.com/migoric/agentia', label: 'agentia' },
 	{ href: 'https://github.com/migoric/agentia-harness', label: 'agentia-harness' },
+	{ href: 'https://github.com/migoric/agentia-service', label: 'agentia-service' },
+	{ href: 'https://github.com/migoric/agentia-site', label: 'agentia-site' },
+	{ href: 'https://github.com/migoric/mstore', label: 'mstore' },
 	{ href: 'https://github.com/migoric/jianxun', label: 'jianxun' },
 ] as const;
 
@@ -72,6 +75,27 @@ export const PROJECTS: readonly Project[] = [
 		description:
 			'The eval and self-improvement loop around those services: multi-turn cases, a holdout gate, and a ledger of what each change predicted before it was tried.',
 		stack: 'TypeScript',
+	},
+	{
+		name: 'agentia-service',
+		href: 'https://github.com/migoric/agentia-service',
+		description:
+			'The multi-agent business host on top of agentia: tenants, auth, A2A, an OpenAI-compatible surface and intent routing.',
+		stack: 'TypeScript',
+	},
+	{
+		name: 'agentia-site',
+		href: 'https://github.com/migoric/agentia-site',
+		description:
+			'The bilingual site for the agentia ecosystem; docs and versions are read live from the three repos at build time.',
+		stack: 'Astro · JavaScript',
+	},
+	{
+		name: 'mstore / mstore-db',
+		href: 'https://github.com/migoric/mstore',
+		description:
+			'A single-file embedded store — KV, bitmap-indexed tables and large bodies, group commit, zero runtime dependencies — and its native macOS client.',
+		stack: 'TypeScript · Swift',
 	},
 	{
 		name: 'jianxun · 简讯',
